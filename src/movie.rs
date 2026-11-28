@@ -7,7 +7,7 @@ use std::{
 
 use serde::{Deserialize, Serialize};
 
-const MIN_LENGTH: u64 = 3600;
+const MIN_LENGTH: u64 = 3600 + 1200;
 const EXTENSIONS: [&str; 4] = ["mkv", "mp4", "avi", "mov"];
 
 #[derive(Serialize, Deserialize, Eq, PartialEq, Clone, Hash)]
