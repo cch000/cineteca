@@ -6,7 +6,7 @@ use cursive::{
     views::{NamedView, Panel, TextView},
 };
 
-use crate::tui::user_data::UserData;
+use crate::user_data::UserData;
 
 pub const STATS_ID: &str = "stats";
 

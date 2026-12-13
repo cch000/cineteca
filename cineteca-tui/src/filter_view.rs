@@ -7,7 +7,7 @@ use cursive::{
     wrap_impl,
 };
 
-use crate::tui::{list_view::ListView, user_data::UserData};
+use crate::{list_view::ListView, user_data::UserData};
 
 const FILTER_ID: &str = "filter";
 

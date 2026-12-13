@@ -111,7 +111,7 @@
           inherit (inputs) nativeBuildInputs buildInputs;
           inputsFrom = [self.packages.${system}.default];
           packages = with pkgs; [
-            nixd
+            nil
             rustfmt
             alejandra
           ];

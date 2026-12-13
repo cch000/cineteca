@@ -1,5 +1,6 @@
 use std::path::Path;
 
+use cineteca_core::archive::Archive;
 use cursive::{
     Cursive, With,
     event::Event,
@@ -12,14 +13,11 @@ use cursive::{
 };
 
 use crate::{
-    archive::Archive,
-    tui::{
-        filter_view::FilterView,
-        info_view::InfoView,
-        list_view::{ListView, SCROLL_ID, SELECT_ID},
-        stats_view::StatsView,
-        user_data::UserData,
-    },
+    filter_view::FilterView,
+    info_view::InfoView,
+    list_view::{ListView, SCROLL_ID, SELECT_ID},
+    stats_view::StatsView,
+    user_data::UserData,
 };
 
 const HELP_KEYBINDS: &[&str] = &[
@@ -32,7 +30,7 @@ const HELP_KEYBINDS: &[&str] = &[
 ];
 
 const TITLE: &str = r"
-  ___(_)_ __   ___| |_ ___  ___ __ _ 
+  ___(_)_ __   ___| |_ ___  ___ __ _
  / __| | '_ \ / _ \ __/ _ \/ __/ _` |
 | (__| | | | |  __/ ||  __/ (_| (_| |
  \___|_|_| |_|\___|\__\___|\___\__,_|";
@@ -94,7 +92,7 @@ impl App {
                             .child(info_view)
                             .child(Panel::new(DummyView).full_height())
                             .child(stats_view)
-                            .fixed_width(19),
+                            .fixed_width(21),
                     ),
                 ),
         );

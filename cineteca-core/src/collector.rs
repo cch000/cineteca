@@ -11,6 +11,7 @@ use crate::movie::Movie;
 pub struct Collector;
 
 impl Collector {
+    #[must_use]
     pub fn collect(path: &Path) -> (Vec<Movie>, u64) {
         Self::ffmpeg_init().expect("Failed to initialize ffmpeg");
 
