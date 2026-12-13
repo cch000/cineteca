@@ -1,4 +1,5 @@
-use crate::{archive::Archive, tui::filter_view::Filter};
+use crate::filter_view::Filter;
+use cineteca_core::archive::Archive;
 
 pub struct UserData {
     archive: Archive,

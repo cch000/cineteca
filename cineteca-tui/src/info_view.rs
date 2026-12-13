@@ -4,7 +4,7 @@ use cursive::{
     views::{NamedView, Panel, TextView},
 };
 
-use crate::tui::{list_view::ListView, user_data::UserData};
+use crate::{list_view::ListView, user_data::UserData};
 
 pub const INFO_ID: &str = "info";
 

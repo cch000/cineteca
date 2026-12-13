@@ -23,6 +23,7 @@ pub struct Archive {
 }
 
 impl Archive {
+    #[must_use]
     pub fn init(path: &Path) -> Self {
         let save_path = path.join(SAVE_FILE);
         Self::load_saved(&save_path).unwrap_or_else(|_| Self::new(path, &save_path))
@@ -58,6 +59,7 @@ impl Archive {
             .unwrap()
     }
 
+    #[must_use]
     pub fn get_path(&self, name: &str) -> &Path {
         self.movies.get(self.get_index(name)).unwrap().path()
     }

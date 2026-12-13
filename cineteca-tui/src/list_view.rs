@@ -10,11 +10,8 @@ use cursive::{
     views::{NamedView, Panel, ResizedView, ScrollView, SelectView},
 };
 
-use crate::{
-    collector::Collector,
-    movie::Movie,
-    tui::{filter_view::Filter, info_view::InfoView, stats_view::StatsView, user_data::UserData},
-};
+use crate::{filter_view::Filter, info_view::InfoView, stats_view::StatsView, user_data::UserData};
+use cineteca_core::{collector::Collector, movie::Movie};
 
 pub const SELECT_ID: &str = "select";
 pub const SCROLL_ID: &str = "scroll";

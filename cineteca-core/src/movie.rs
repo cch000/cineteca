@@ -30,7 +30,7 @@ impl TryFrom<&Path> for MovieName {
                 word
             }
             .parse()
-            .map(|x: u32| x > 1900 || x < 2100)
+            .map(|x: u32| x > 1900 && x < 2100)
             .is_ok()
         };
 
@@ -88,18 +88,22 @@ pub struct Movie {
 }
 
 impl Movie {
+    #[must_use]
     pub const fn path(&self) -> &PathBuf {
         &self.path.0
     }
 
+    #[must_use]
     pub fn name(&self) -> &str {
         &self.name.0
     }
 
+    #[must_use]
     pub const fn watched(&self) -> Option<SystemTime> {
         self.since_watched
     }
 
+    #[must_use]
     pub fn pretty_length(&self) -> String {
         let minutes = self.length.0.get() / 60 % 60 + 1;
         let hours = self.length.0.get() / 3600;
@@ -112,6 +116,7 @@ impl Movie {
         }
     }
 
+    #[must_use]
     pub fn pretty_watched(&self) -> String {
         self.since_watched.map_or_else(
             || "Not yet".to_string(),

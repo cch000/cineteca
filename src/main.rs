@@ -1,11 +1,5 @@
-mod archive;
-mod collector;
-mod movie;
-mod tui;
-
+use cineteca_tui::app::App;
 use std::{env, error::Error, path::PathBuf};
-
-use crate::tui::app::App;
 
 fn main() -> Result<(), Box<dyn Error>> {
     match env::args().nth(1).as_deref().unwrap_or(".") {
