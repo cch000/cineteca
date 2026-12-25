@@ -4,9 +4,9 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-ffmpeg-next = "9.0.0"
-serde = { version = "1.0.228", features = ["derive"] }
-serde_json = "1.0.150"
-time = { version = "0.3.47", features = ["serde"] }
-walkdir = "2.5.0"
+ffmpeg-next = "9.1.0"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+time = { version = "0.3.55", features = ["serde"] }
+walkdir = "3.1.1"
 
